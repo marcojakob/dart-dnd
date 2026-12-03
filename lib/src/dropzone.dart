@@ -1,4 +1,4 @@
-part of dnd;
+part of '../dnd.dart';
 
 /// The [Dropzone] detects when a [Draggable] is dragged over it or dropped on
 /// it. An [acceptor] can be provided to specify which [Draggable]s will be

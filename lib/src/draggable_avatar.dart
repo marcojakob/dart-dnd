@@ -1,4 +1,4 @@
-part of dnd;
+part of '../dnd.dart';
 
 /// The [AvatarHandler] is responsible for creating, position, and removing
 /// a drag avatar. A drag avatar provides visual feedback during the drag
