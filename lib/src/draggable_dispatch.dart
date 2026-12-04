@@ -1,4 +1,4 @@
-part of dnd;
+part of '../dnd.dart';
 
 /// Dispatches [MouseEvent]s for dragEnter, dragOver, and dragLeave.
 ///

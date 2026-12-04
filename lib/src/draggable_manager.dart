@@ -1,4 +1,4 @@
-part of dnd;
+part of '../dnd.dart';
 
 /// Class responsible for managing browser events.
 ///

@@ -1,4 +1,4 @@
-part of dnd;
+part of '../dnd.dart';
 
 /// Info about the current drag operation. Must be a top-level variable so that
 /// all [Draggable]s know when a drag operation is already handled.

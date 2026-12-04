@@ -1,4 +1,4 @@
-part of dnd;
+part of '../dnd.dart';
 
 /// An acceptor defines which draggable elements are accepted by a [Dropzone].
 abstract class Acceptor {
